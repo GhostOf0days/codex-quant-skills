@@ -1,0 +1,4 @@
+interface:
+  display_name: "LOB Simulation"
+  short_description: "pathwise convergence and variance-reduction effectiveness"
+  default_prompt: "build lob simulation workflows for pathwise convergence and variance-reduction effectiveness with concrete diagnostics, limits, and rollout controls."

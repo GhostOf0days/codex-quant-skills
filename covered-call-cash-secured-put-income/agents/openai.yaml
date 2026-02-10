@@ -1,0 +1,4 @@
+interface:
+  display_name: "Covered Call Cash Secured Put Income"
+  short_description: "premium yield and drawdown profile by moneyness bucket."
+  default_prompt: "build covered call cash secured put income workflows with concrete diagnostics, controls, and deployment safeguards."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multicast Market Data Networking"
+  short_description: "packet-path latency, multicast integrity, and loss recovery"
+  default_prompt: "build multicast market data networking workflows for packet-path latency, multicast integrity, and loss recovery with concrete diagnostics, limits, and rollout controls."

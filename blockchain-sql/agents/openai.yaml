@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blockchain SQL"
+  short_description: "query correctness, indexing strategy, and point-in-time consistency"
+  default_prompt: "build blockchain sql workflows for query correctness, indexing strategy, and point-in-time consistency with concrete diagnostics, limits, and rollout controls."

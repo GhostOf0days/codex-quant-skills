@@ -1,0 +1,4 @@
+interface:
+  display_name: "Natural Language Processing"
+  short_description: "text normalization, signal extraction, and event-time alignment"
+  default_prompt: "build natural language processing workflows for text normalization, signal extraction, and event-time alignment with concrete diagnostics, limits, and rollout controls."

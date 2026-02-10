@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross Listing Arbitrage"
+  short_description: "parity gap distribution by listing pair and session overlap."
+  default_prompt: "build cross listing arbitrage workflows with diagnostics, controls, and production safeguards."

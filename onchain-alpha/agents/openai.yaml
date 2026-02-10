@@ -1,0 +1,4 @@
+interface:
+  display_name: "Onchain Alpha"
+  short_description: "feature decay and information half-life diagnostics."
+  default_prompt: "build onchain alpha workflows with concrete diagnostics, controls, and deployment safeguards."

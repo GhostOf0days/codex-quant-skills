@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Making"
+  short_description: "bid-ask capture versus adverse-selection cost."
+  default_prompt: "build market making workflows with concrete diagnostics, controls, and deployment safeguards."

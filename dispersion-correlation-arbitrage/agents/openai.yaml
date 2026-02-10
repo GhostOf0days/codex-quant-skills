@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dispersion Correlation Arbitrage"
+  short_description: "relative-value dislocations, hedge slippage, and convergence uncertainty"
+  default_prompt: "build dispersion correlation arbitrage workflows for relative-value dislocations, hedge slippage, and convergence uncertainty with concrete diagnostics, limits, and rollout controls."

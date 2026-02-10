@@ -1,0 +1,4 @@
+interface:
+  display_name: "Financial Computing Python"
+  short_description: "feature leakage and look-ahead checks on timestamp alignment."
+  default_prompt: "build financial computing python workflows with concrete diagnostics, controls, and deployment safeguards."

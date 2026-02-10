@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backtesting Validation"
+  short_description: "historical simulation integrity and leakage prevention"
+  default_prompt: "build backtesting validation workflows for historical simulation integrity and leakage prevention with concrete diagnostics, limits, and rollout controls."

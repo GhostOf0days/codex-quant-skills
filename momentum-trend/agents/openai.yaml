@@ -1,0 +1,4 @@
+interface:
+  display_name: "Momentum Trend"
+  short_description: "trend persistence, breakout quality, and turnover-aware sizing"
+  default_prompt: "build momentum trend workflows for trend persistence, breakout quality, and turnover-aware sizing with concrete diagnostics, limits, and rollout controls."

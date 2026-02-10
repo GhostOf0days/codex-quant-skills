@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hardware Software Codesign"
+  short_description: "hardware and software workflows in production trading systems"
+  default_prompt: "build hardware software codesign workflows for hardware and software workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

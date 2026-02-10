@@ -1,0 +1,4 @@
+interface:
+  display_name: "Financial Computing Numpy"
+  short_description: "broadcasting correctness and shape invariants across modules."
+  default_prompt: "build financial computing numpy workflows with concrete diagnostics, controls, and deployment safeguards."

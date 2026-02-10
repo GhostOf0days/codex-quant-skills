@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crypto Systematic"
+  short_description: "venue fragmentation, funding pressure, and liquidation risk"
+  default_prompt: "build crypto systematic workflows for venue fragmentation, funding pressure, and liquidation risk with concrete diagnostics, limits, and rollout controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stochastic Calculus Finance"
+  short_description: "martingale tests under chosen numeraire."
+  default_prompt: "build stochastic calculus finance workflows with concrete diagnostics, controls, and deployment safeguards."

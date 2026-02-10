@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auction Market Mechanisms"
+  short_description: "opening and closing auction imbalance behavior"
+  default_prompt: "build auction market mechanisms workflows for opening and closing auction imbalance behavior with concrete diagnostics, limits, and rollout controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Load Balancing"
+  short_description: "traffic-distribution stability and failover balance"
+  default_prompt: "build load balancing workflows for traffic-distribution stability and failover balance with concrete diagnostics, limits, and rollout controls."

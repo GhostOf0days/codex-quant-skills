@@ -1,0 +1,4 @@
+interface:
+  display_name: "Order Types Instructions"
+  short_description: "instruction design, sizing cadence, and adverse-selection control"
+  default_prompt: "build order types instructions workflows for instruction design, sizing cadence, and adverse-selection control with concrete diagnostics, limits, and rollout controls."

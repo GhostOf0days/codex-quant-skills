@@ -1,0 +1,4 @@
+interface:
+  display_name: "Greek Scenario Risk Attribution"
+  short_description: "greek attribution completeness and residual error rate."
+  default_prompt: "build greek scenario risk attribution workflows with diagnostics, controls, and production safeguards."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Capacity Crowding"
+  short_description: "capacity and crowding workflows in production trading systems"
+  default_prompt: "build capacity crowding workflows for capacity and crowding workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

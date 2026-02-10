@@ -1,0 +1,4 @@
+interface:
+  display_name: "Principal Protected Notes"
+  short_description: "structured payoff decomposition with issuer-risk and hedge diagnostics"
+  default_prompt: "build principal protected note workflows with bond-floor and option-sleeve decomposition, greek risk diagnostics, and production release controls."

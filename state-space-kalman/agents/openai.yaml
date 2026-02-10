@@ -1,0 +1,4 @@
+interface:
+  display_name: "State Space Kalman"
+  short_description: "latent-factor filtering and transition stability"
+  default_prompt: "build state space kalman workflows for latent-factor filtering and transition stability with concrete diagnostics, limits, and rollout controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stochastic Calculus SDE"
+  short_description: "strong and weak convergence versus time-step size."
+  default_prompt: "build stochastic calculus sde workflows with concrete diagnostics, controls, and deployment safeguards."

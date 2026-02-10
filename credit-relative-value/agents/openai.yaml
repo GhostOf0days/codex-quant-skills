@@ -1,0 +1,4 @@
+interface:
+  display_name: "Credit Relative Value"
+  short_description: "credit and relative workflows in production trading systems"
+  default_prompt: "build credit relative value workflows for credit and relative workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

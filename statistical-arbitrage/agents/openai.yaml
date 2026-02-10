@@ -1,0 +1,4 @@
+interface:
+  display_name: "Statistical Arbitrage"
+  short_description: "cointegration spreads, hedge-ratio stability, and convergence timing"
+  default_prompt: "build statistical arbitrage workflows for cointegration spreads, hedge-ratio stability, and convergence timing with concrete diagnostics, limits, and rollout controls."

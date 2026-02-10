@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conversion Reversal Box Arbitrage"
+  short_description: "options financing-arbitrage diagnostics using conversions, reversals, and boxes"
+  default_prompt: "build conversion, reversal, and box arbitrage workflows with implied-rate diagnostics, net-edge filters, and production execution controls."

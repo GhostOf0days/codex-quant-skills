@@ -1,0 +1,4 @@
+interface:
+  display_name: "Order Management Pretrade Risk"
+  short_description: "exposure aggregation, limit management, and scenario-loss resilience"
+  default_prompt: "build order management pretrade risk workflows for exposure aggregation, limit management, and scenario-loss resilience with concrete diagnostics, limits, and rollout controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dark Pool Routing"
+  short_description: "hidden-liquidity routing and information leakage control"
+  default_prompt: "build dark pool routing workflows for hidden-liquidity routing and information leakage control with concrete diagnostics, limits, and rollout controls."

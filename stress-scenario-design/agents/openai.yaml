@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stress Scenario Design"
+  short_description: "extreme-scenario coverage and capital-impact assessment"
+  default_prompt: "build stress scenario design workflows for extreme-scenario coverage and capital-impact assessment with concrete diagnostics, limits, and rollout controls."

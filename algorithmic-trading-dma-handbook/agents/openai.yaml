@@ -1,0 +1,4 @@
+interface:
+  display_name: "Algorithmic Trading DMA Handbook"
+  short_description: "algorithmic and trading workflows in production trading systems"
+  default_prompt: "build algorithmic trading dma handbook workflows for algorithmic and trading workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

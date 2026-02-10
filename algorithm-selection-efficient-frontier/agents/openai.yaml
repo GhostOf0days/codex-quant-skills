@@ -1,0 +1,4 @@
+interface:
+  display_name: "Algorithm Selection Efficient Frontier"
+  short_description: "frontier stability across regimes and volatility states."
+  default_prompt: "build algorithm selection efficient frontier workflows with concrete diagnostics, controls, and deployment safeguards."

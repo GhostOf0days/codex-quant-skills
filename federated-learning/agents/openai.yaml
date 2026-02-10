@@ -1,0 +1,4 @@
+interface:
+  display_name: "Federated Learning"
+  short_description: "distributed model updates, privacy budgets, and drift management"
+  default_prompt: "build federated learning workflows for distributed model updates, privacy budgets, and drift management with concrete diagnostics, limits, and rollout controls."

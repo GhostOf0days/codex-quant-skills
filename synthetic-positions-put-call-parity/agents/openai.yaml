@@ -1,0 +1,4 @@
+interface:
+  display_name: "Synthetic Positions Put Call Parity"
+  short_description: "synthetic replication and parity residual diagnostics for options markets"
+  default_prompt: "build synthetic positions and put call parity workflows with carry-adjusted residual checks, stress diagnostics, and production control gates."

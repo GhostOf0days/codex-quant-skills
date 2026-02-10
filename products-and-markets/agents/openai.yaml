@@ -1,0 +1,4 @@
+interface:
+  display_name: "Products And Markets"
+  short_description: "products and markets workflows in production trading systems"
+  default_prompt: "build products and markets workflows for products and markets workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

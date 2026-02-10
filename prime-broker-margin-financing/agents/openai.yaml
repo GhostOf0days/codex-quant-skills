@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prime Broker Margin Financing"
+  short_description: "prime and broker workflows in production trading systems"
+  default_prompt: "build prime broker margin financing workflows for prime and broker workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

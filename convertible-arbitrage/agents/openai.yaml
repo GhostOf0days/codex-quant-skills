@@ -1,0 +1,4 @@
+interface:
+  display_name: "Convertible Arbitrage"
+  short_description: "relative-value dislocations, hedge slippage, and convergence uncertainty"
+  default_prompt: "build convertible arbitrage workflows for relative-value dislocations, hedge slippage, and convergence uncertainty with concrete diagnostics, limits, and rollout controls."

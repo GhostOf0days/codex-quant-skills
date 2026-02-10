@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kill Switch Controls"
+  short_description: "kill and switch workflows in production trading systems"
+  default_prompt: "build kill switch controls workflows for kill and switch workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

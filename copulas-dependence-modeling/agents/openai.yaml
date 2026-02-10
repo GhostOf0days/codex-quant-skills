@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copulas Dependence Modeling"
+  short_description: "tail-dependence calibration and copula scenario validation"
+  default_prompt: "build copula dependence workflows with family selection, tail-fit validation, and production risk controls."

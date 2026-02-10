@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clearinghouse Posttrade"
+  short_description: "margin waterfall, settlement integrity, and default-handling procedures"
+  default_prompt: "build clearinghouse posttrade workflows for margin waterfall, settlement integrity, and default-handling procedures with concrete diagnostics, limits, and rollout controls."

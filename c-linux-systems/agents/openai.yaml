@@ -1,0 +1,4 @@
+interface:
+  display_name: "C Linux Systems"
+  short_description: "kernel-path tuning and scheduler-jitter control"
+  default_prompt: "build c linux systems workflows for kernel-path tuning and scheduler-jitter control with concrete diagnostics, limits, and rollout controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Credit Risk"
+  short_description: "pd lgd ead calibration and portfolio credit-loss validation"
+  default_prompt: "build credit risk workflows with expected-loss decomposition validation, stress testing, and production limit controls."

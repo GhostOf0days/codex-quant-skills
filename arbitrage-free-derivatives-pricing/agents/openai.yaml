@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arbitrage Free Derivatives Pricing"
+  short_description: "pricing residual by product, strike, and maturity."
+  default_prompt: "build arbitrage free derivatives pricing workflows with concrete diagnostics, controls, and deployment safeguards."

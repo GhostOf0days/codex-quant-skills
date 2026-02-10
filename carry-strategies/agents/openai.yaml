@@ -1,0 +1,4 @@
+interface:
+  display_name: "Carry Strategies"
+  short_description: "roll-down yield capture and funding sensitivity"
+  default_prompt: "build carry strategies workflows for roll-down yield capture and funding sensitivity with concrete diagnostics, limits, and rollout controls."

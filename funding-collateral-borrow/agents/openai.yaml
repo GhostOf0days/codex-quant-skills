@@ -1,0 +1,4 @@
+interface:
+  display_name: "Funding Collateral Borrow"
+  short_description: "funding and collateral workflows in production trading systems"
+  default_prompt: "build funding collateral borrow workflows for funding and collateral workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

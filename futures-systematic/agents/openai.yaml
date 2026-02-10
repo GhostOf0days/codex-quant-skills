@@ -1,0 +1,4 @@
+interface:
+  display_name: "Futures Systematic"
+  short_description: "roll mechanics, basis dynamics, and contract-selection rules"
+  default_prompt: "build futures systematic workflows for roll mechanics, basis dynamics, and contract-selection rules with concrete diagnostics, limits, and rollout controls."

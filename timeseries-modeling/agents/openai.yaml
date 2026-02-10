@@ -1,0 +1,4 @@
+interface:
+  display_name: "Timeseries Modeling"
+  short_description: "lag structure, regime change detection, and forecast calibration"
+  default_prompt: "build timeseries modeling workflows for lag structure, regime change detection, and forecast calibration with concrete diagnostics, limits, and rollout controls."

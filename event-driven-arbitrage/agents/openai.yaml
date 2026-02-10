@@ -1,0 +1,4 @@
+interface:
+  display_name: "Event Driven Arbitrage"
+  short_description: "spread-implied probability versus model probability divergence."
+  default_prompt: "build event driven arbitrage workflows with diagnostics, controls, and production safeguards."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Volatility Skew Term Structure Trading"
+  short_description: "skew and term-structure dislocation trading with vega-risk diagnostics"
+  default_prompt: "build volatility skew and term-structure trading workflows with surface diagnostics, greek concentration controls, and production risk gates."

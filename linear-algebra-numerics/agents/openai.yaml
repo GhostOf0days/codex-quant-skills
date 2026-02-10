@@ -1,0 +1,4 @@
+interface:
+  display_name: "Linear Algebra Numerics"
+  short_description: "matrix conditioning and factor-space stability"
+  default_prompt: "build linear algebra numerics workflows for matrix conditioning and factor-space stability with concrete diagnostics, limits, and rollout controls."

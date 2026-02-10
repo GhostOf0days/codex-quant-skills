@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Transparency Offhours"
+  short_description: "after-hours transparency, reporting lag, and lit versus off-exchange diagnostics"
+  default_prompt: "build market transparency offhours workflows with session-aware execution diagnostics, reporting-lag controls, and production market-structure guardrails."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Credit Analytics"
+  short_description: "bond cds basis and credit-curve validation by issuer and tenor"
+  default_prompt: "build credit analytics workflows with spread-curve validation, basis monitoring, and production quality controls."

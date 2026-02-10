@@ -1,0 +1,4 @@
+interface:
+  display_name: "Regulatory Disclosure Event Engine"
+  short_description: "reporting completeness and control-evidence traceability"
+  default_prompt: "build regulatory disclosure event engine workflows for reporting completeness and control-evidence traceability with concrete diagnostics, limits, and rollout controls."

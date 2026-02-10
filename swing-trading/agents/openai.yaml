@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swing Trading"
+  short_description: "setup win rate and expectancy by market regime."
+  default_prompt: "build swing trading workflows with concrete diagnostics, controls, and deployment safeguards."

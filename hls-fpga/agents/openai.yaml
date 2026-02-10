@@ -1,0 +1,4 @@
+interface:
+  display_name: "HLS FPGA"
+  short_description: "initiation interval and loop-latency target attainment."
+  default_prompt: "build hls fpga workflows with diagnostics, controls, and production safeguards."

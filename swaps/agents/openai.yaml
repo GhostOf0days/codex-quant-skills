@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swaps"
+  short_description: "curve-consistent swap pricing and sensitivity validation"
+  default_prompt: "build swaps workflows with valuation controls, dv01 validation, and basis-risk monitoring for production books."

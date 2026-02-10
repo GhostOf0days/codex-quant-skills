@@ -1,0 +1,4 @@
+interface:
+  display_name: "Consolidated Tape NBBO"
+  short_description: "cross-venue nbbo reconstruction and trade-through diagnostics"
+  default_prompt: "build consolidated tape and nbbo workflows with protected-quote reconciliation, latency diagnostics, and production integrity controls."

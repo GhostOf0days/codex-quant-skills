@@ -1,0 +1,4 @@
+interface:
+  display_name: "MBP MBO Level Data"
+  short_description: "level-1/2/3 feed reconciliation and queue-state diagnostics"
+  default_prompt: "build mbp and mbo level-data workflows with top-of-book reconciliation, queue analytics, and production feed-integrity controls."

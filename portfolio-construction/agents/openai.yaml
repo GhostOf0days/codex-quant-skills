@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portfolio Construction"
+  short_description: "active risk attribution and factor exposure drift."
+  default_prompt: "build portfolio construction workflows with concrete diagnostics, controls, and deployment safeguards."

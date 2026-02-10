@@ -1,0 +1,4 @@
+interface:
+  display_name: "Factor Research"
+  short_description: "exposure decomposition and regime-dependent premia behavior"
+  default_prompt: "build factor research workflows for exposure decomposition and regime-dependent premia behavior with concrete diagnostics, limits, and rollout controls."

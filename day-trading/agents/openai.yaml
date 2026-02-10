@@ -1,0 +1,4 @@
+interface:
+  display_name: "Day Trading"
+  short_description: "signal hit rate and decay within intraday horizons."
+  default_prompt: "build day trading workflows with concrete diagnostics, controls, and deployment safeguards."

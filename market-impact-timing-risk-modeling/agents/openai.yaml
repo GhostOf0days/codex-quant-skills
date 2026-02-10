@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Impact Timing Risk Modeling"
+  short_description: "impact coefficient stability by venue and volatility regime."
+  default_prompt: "build market impact timing risk modeling workflows with concrete diagnostics, controls, and deployment safeguards."

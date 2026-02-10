@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zero Knowledge Proofs"
+  short_description: "proof-generation latency, verifier correctness, and privacy guarantees"
+  default_prompt: "build zero knowledge proofs workflows for proof-generation latency, verifier correctness, and privacy guarantees with concrete diagnostics, limits, and rollout controls."

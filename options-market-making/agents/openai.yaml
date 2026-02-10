@@ -1,0 +1,4 @@
+interface:
+  display_name: "Options Market Making"
+  short_description: "quote hit-rate and adverse-selection by node."
+  default_prompt: "build options market making workflows with concrete diagnostics, controls, and deployment safeguards."

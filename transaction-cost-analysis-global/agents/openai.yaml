@@ -1,0 +1,4 @@
+interface:
+  display_name: "Transaction Cost Analysis Global"
+  short_description: "transaction and cost workflows in production trading systems"
+  default_prompt: "build transaction cost analysis global workflows for transaction and cost workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

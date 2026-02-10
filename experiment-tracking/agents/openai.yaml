@@ -1,0 +1,4 @@
+interface:
+  display_name: "Experiment Tracking"
+  short_description: "experiment and tracking workflows in production trading systems"
+  default_prompt: "build experiment tracking workflows for experiment and tracking workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

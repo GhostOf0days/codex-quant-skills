@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Governance Lineage"
+  short_description: "schema contracts, freshness tracking, and lineage completeness"
+  default_prompt: "build data governance lineage workflows for schema contracts, freshness tracking, and lineage completeness with concrete diagnostics, limits, and rollout controls."

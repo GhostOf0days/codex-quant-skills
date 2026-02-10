@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reference Data Corporate Actions"
+  short_description: "schema contracts, freshness tracking, and lineage completeness"
+  default_prompt: "build reference data corporate actions workflows for schema contracts, freshness tracking, and lineage completeness with concrete diagnostics, limits, and rollout controls."

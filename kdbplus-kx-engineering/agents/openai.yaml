@@ -1,0 +1,4 @@
+interface:
+  display_name: "kdb+ KX Engineering"
+  short_description: "columnar schema design, point-in-time joins, and query-latency control"
+  default_prompt: "build kdb+ kx engineering workflows for columnar schema design, point-in-time joins, and query-latency control with concrete diagnostics, limits, and rollout controls."

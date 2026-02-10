@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prediction Markets"
+  short_description: "implied probabilities, liquidity dynamics, and market-resolution integrity"
+  default_prompt: "build prediction markets workflows for implied probabilities, liquidity dynamics, and market-resolution integrity with concrete diagnostics, limits, and rollout controls."

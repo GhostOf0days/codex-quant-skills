@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hidden Liquidity Execution Probability"
+  short_description: "fill-probability calibration by venue and time bucket."
+  default_prompt: "build hidden liquidity execution probability workflows with concrete diagnostics, controls, and deployment safeguards."

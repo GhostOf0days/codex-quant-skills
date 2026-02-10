@@ -1,0 +1,4 @@
+interface:
+  display_name: "Machine Learning Foundations"
+  short_description: "feature pipelines, generalization control, and model-monitoring discipline"
+  default_prompt: "build machine learning foundations workflows for feature pipelines, generalization control, and model-monitoring discipline with concrete diagnostics, limits, and rollout controls."

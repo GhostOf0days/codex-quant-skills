@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Stochastic Vol Modeling"
+  short_description: "calibration residual heatmap across strike and tenor."
+  default_prompt: "build local stochastic vol modeling workflows with concrete diagnostics, controls, and deployment safeguards."

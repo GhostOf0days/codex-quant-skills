@@ -1,0 +1,4 @@
+interface:
+  display_name: "Regression"
+  short_description: "feature-target stability, residual structure, and out-of-sample fit"
+  default_prompt: "build regression workflows for feature-target stability, residual structure, and out-of-sample fit with concrete diagnostics, limits, and rollout controls."

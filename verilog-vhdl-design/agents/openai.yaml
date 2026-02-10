@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verilog VHDL Design"
+  short_description: "synthesizable rtl modules, deterministic state machines, and testbench coverage"
+  default_prompt: "build verilog vhdl design workflows for synthesizable rtl modules, deterministic state machines, and testbench coverage with concrete diagnostics, limits, and rollout controls."

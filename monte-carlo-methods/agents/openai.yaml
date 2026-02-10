@@ -1,0 +1,4 @@
+interface:
+  display_name: "Monte Carlo Methods"
+  short_description: "monte and carlo workflows in production trading systems"
+  default_prompt: "build monte carlo methods workflows for monte and carlo workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

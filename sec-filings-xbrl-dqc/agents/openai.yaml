@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEC Filings XBRL DQC"
+  short_description: "filing-tag integrity, taxonomy consistency, and dqc breach detection"
+  default_prompt: "build sec filings xbrl dqc workflows for filing-tag integrity, taxonomy consistency, and dqc breach detection with concrete diagnostics, limits, and rollout controls."

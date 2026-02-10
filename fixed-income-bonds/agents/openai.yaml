@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fixed Income Bonds"
+  short_description: "curve construction, duration-convexity risk, and spread decomposition"
+  default_prompt: "build fixed income bonds workflows for curve construction, duration-convexity risk, and spread decomposition with concrete diagnostics, limits, and rollout controls."

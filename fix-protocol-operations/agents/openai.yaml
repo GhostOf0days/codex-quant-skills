@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fix Protocol Operations"
+  short_description: "fix and protocol workflows in production trading systems"
+  default_prompt: "build fix protocol operations workflows for fix and protocol workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

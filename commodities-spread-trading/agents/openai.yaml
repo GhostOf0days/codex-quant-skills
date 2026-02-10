@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commodities Spread Trading"
+  short_description: "curve seasonality, storage effects, and basis shocks"
+  default_prompt: "build commodities spread trading workflows for curve seasonality, storage effects, and basis shocks with concrete diagnostics, limits, and rollout controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Order Aggressiveness Modeling"
+  short_description: "fill probability by aggressiveness bucket and venue."
+  default_prompt: "build order aggressiveness modeling workflows with diagnostics, controls, and production safeguards."

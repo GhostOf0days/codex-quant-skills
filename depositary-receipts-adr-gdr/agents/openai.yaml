@@ -1,0 +1,4 @@
+interface:
+  display_name: "Depositary Receipts ADR GDR"
+  short_description: "cross-listing parity, fx conversion frictions, and timezone information flow"
+  default_prompt: "build depositary receipts adr gdr workflows for cross-listing parity, fx conversion frictions, and timezone information flow with concrete diagnostics, limits, and rollout controls."

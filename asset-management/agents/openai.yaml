@@ -1,0 +1,4 @@
+interface:
+  display_name: "Asset Management"
+  short_description: "mandate constraints and benchmark-relative allocation decisions"
+  default_prompt: "build asset management workflows for mandate constraints and benchmark-relative allocation decisions with concrete diagnostics, limits, and rollout controls."

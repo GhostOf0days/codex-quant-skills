@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exercise Assignment Dividend Risk"
+  short_description: "early-exercise and assignment risk controls around dividend events"
+  default_prompt: "build exercise, assignment, and dividend-risk workflows with event-aware diagnostics, threshold controls, and production hedge procedures."

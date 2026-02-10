@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gpu CUDA Acceleration"
+  short_description: "kernel occupancy balance and transfer-latency tradeoffs"
+  default_prompt: "build gpu cuda acceleration workflows for kernel occupancy balance and transfer-latency tradeoffs with concrete diagnostics, limits, and rollout controls."

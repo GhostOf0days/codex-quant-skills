@@ -1,0 +1,4 @@
+interface:
+  display_name: "Automated Market Makers"
+  short_description: "pool invariant behavior, concentrated liquidity, and rebalancing cost"
+  default_prompt: "build automated market makers workflows for pool invariant behavior, concentrated liquidity, and rebalancing cost with concrete diagnostics, limits, and rollout controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implementation Shortfall Adaptive Execution"
+  short_description: "implementation shortfall decomposition into impact and timing components."
+  default_prompt: "build implementation shortfall adaptive execution workflows with diagnostics, controls, and production safeguards."

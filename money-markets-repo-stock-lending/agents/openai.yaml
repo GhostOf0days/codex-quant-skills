@@ -1,0 +1,4 @@
+interface:
+  display_name: "Money Markets Repo Stock Lending"
+  short_description: "repo specialness, borrow pressure, and settlement-fail risk analytics"
+  default_prompt: "build money markets repo stock lending workflows with financing decomposition, borrow stress diagnostics, and production funding risk controls."

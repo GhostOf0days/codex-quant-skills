@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interdealer Dealer Client Markets"
+  short_description: "rfq/rfs quote quality, response latency, and channel execution diagnostics"
+  default_prompt: "build interdealer dealer client market workflows for quote-quality analytics, channel-level stress diagnostics, and production execution controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forex Systematic"
+  short_description: "factor contribution stability across market regimes."
+  default_prompt: "build forex systematic workflows with concrete diagnostics, controls, and deployment safeguards."

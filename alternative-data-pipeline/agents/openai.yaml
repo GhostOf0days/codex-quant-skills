@@ -1,0 +1,4 @@
+interface:
+  display_name: "Alternative Data Pipeline"
+  short_description: "schema contracts, freshness tracking, and lineage completeness"
+  default_prompt: "build alternative data pipeline workflows for schema contracts, freshness tracking, and lineage completeness with concrete diagnostics, limits, and rollout controls."

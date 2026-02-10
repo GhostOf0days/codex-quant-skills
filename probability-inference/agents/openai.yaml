@@ -1,0 +1,4 @@
+interface:
+  display_name: "Probability Inference"
+  short_description: "distribution assumptions and tail-event realism"
+  default_prompt: "build probability inference workflows for distribution assumptions and tail-event realism with concrete diagnostics, limits, and rollout controls."

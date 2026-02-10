@@ -1,0 +1,4 @@
+interface:
+  display_name: "Risk Reversal Skew Trading"
+  short_description: "skew zscore and percentile dynamics over rolling windows."
+  default_prompt: "build risk reversal skew trading workflows with concrete diagnostics, controls, and deployment safeguards."

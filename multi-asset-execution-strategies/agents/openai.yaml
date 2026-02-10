@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi Asset Execution Strategies"
+  short_description: "mandate constraints and benchmark-relative allocation decisions"
+  default_prompt: "build multi asset execution strategies workflows for mandate constraints and benchmark-relative allocation decisions with concrete diagnostics, limits, and rollout controls."

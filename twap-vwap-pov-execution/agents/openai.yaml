@@ -1,0 +1,4 @@
+interface:
+  display_name: "TWAP VWAP POV Execution"
+  short_description: "benchmark slippage by schedule type and urgency tier."
+  default_prompt: "build twap vwap pov execution workflows with concrete diagnostics, controls, and deployment safeguards."

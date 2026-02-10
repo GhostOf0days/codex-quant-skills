@@ -1,0 +1,4 @@
+interface:
+  display_name: "Disaster Recovery BCP"
+  short_description: "disaster and recovery workflows in production trading systems"
+  default_prompt: "build disaster recovery bcp workflows for disaster and recovery workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Observability Sre Trading"
+  short_description: "observability and sre workflows in production trading systems"
+  default_prompt: "build observability sre trading workflows for observability and sre workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

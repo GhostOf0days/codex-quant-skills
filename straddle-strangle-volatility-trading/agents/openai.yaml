@@ -1,0 +1,4 @@
+interface:
+  display_name: "Straddle Strangle Volatility Trading"
+  short_description: "expected-move versus implied-move gap analysis."
+  default_prompt: "build straddle strangle volatility trading workflows with concrete diagnostics, controls, and deployment safeguards."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Option Spreads Combinations"
+  short_description: "multi-leg options structures with payoff, greek, and execution diagnostics"
+  default_prompt: "build option spreads and combinations workflows with payoff validation, greek stress diagnostics, and multi-leg execution controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Equities Stocks"
+  short_description: "cross-sectional dispersion, liquidity tiers, and corporate actions"
+  default_prompt: "build equities stocks workflows for cross-sectional dispersion, liquidity tiers, and corporate actions with concrete diagnostics, limits, and rollout controls."

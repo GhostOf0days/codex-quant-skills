@@ -1,0 +1,4 @@
+interface:
+  display_name: "Funding Basis Arbitrage"
+  short_description: "basis level and zscore by tenor and venue."
+  default_prompt: "build funding basis arbitrage workflows with diagnostics, controls, and production safeguards."

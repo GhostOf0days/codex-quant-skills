@@ -1,0 +1,4 @@
+interface:
+  display_name: "ETF Structure Liquidity"
+  short_description: "primary-secondary dislocations, basket liquidity, and creation-redemption frictions"
+  default_prompt: "build etf structure liquidity workflows for primary-secondary dislocations, basket liquidity, and creation-redemption frictions with concrete diagnostics, limits, and rollout controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Index Arbitrage"
+  short_description: "basis residual distribution by index and session."
+  default_prompt: "build index arbitrage workflows with concrete diagnostics, controls, and deployment safeguards."

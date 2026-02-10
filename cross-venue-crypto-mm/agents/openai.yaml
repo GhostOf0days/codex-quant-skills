@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross Venue Crypto Mm"
+  short_description: "venue fragmentation, funding pressure, and liquidation risk"
+  default_prompt: "build cross venue crypto mm workflows for venue fragmentation, funding pressure, and liquidation risk with concrete diagnostics, limits, and rollout controls."

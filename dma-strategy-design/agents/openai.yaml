@@ -1,0 +1,4 @@
+interface:
+  display_name: "DMA Strategy Design"
+  short_description: "dma and strategy workflows in production trading systems"
+  default_prompt: "build dma strategy design workflows for dma and strategy workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

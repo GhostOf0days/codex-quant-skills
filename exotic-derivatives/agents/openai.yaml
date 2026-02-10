@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exotic Derivatives"
+  short_description: "exotic and derivatives workflows in production trading systems"
+  default_prompt: "build exotic derivatives workflows for exotic and derivatives workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

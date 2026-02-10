@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model Validation Independent"
+  short_description: "holdout robustness and stress-case consistency"
+  default_prompt: "build model validation independent workflows for holdout robustness and stress-case consistency with concrete diagnostics, limits, and rollout controls."

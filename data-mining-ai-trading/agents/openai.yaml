@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Mining AI Trading"
+  short_description: "schema contracts, freshness tracking, and lineage completeness"
+  default_prompt: "build data mining ai trading workflows for schema contracts, freshness tracking, and lineage completeness with concrete diagnostics, limits, and rollout controls."

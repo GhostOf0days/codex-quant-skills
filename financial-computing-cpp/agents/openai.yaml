@@ -1,0 +1,4 @@
+interface:
+  display_name: "Financial Computing C++"
+  short_description: "p50/p99 latency by function and code path."
+  default_prompt: "build financial computing cpp workflows with concrete diagnostics, controls, and deployment safeguards."

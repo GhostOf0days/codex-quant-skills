@@ -1,0 +1,4 @@
+interface:
+  display_name: "Statistics"
+  short_description: "inference validation, uncertainty checks, and test validity controls"
+  default_prompt: "build statistics workflows with hypothesis testing validation, uncertainty quantification, and production validation controls."

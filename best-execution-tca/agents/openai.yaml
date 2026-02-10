@@ -1,0 +1,4 @@
+interface:
+  display_name: "Best Execution Tca"
+  short_description: "benchmark-relative cost by venue, broker, and order type."
+  default_prompt: "build best execution tca workflows with concrete diagnostics, controls, and deployment safeguards."

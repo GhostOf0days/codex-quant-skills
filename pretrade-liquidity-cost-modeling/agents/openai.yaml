@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pretrade Liquidity Cost Modeling"
+  short_description: "pre-trade impact forecast error by size bucket."
+  default_prompt: "build pretrade liquidity cost modeling workflows with diagnostics, controls, and production safeguards."

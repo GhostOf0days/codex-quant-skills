@@ -1,0 +1,4 @@
+interface:
+  display_name: "Realtime Risk Engine"
+  short_description: "exposure aggregation, limit management, and scenario-loss resilience"
+  default_prompt: "build realtime risk engine workflows for exposure aggregation, limit management, and scenario-loss resilience with concrete diagnostics, limits, and rollout controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mean Reversion"
+  short_description: "short-horizon reversal signals, entry thresholds, and stop logic"
+  default_prompt: "build mean reversion workflows for short-horizon reversal signals, entry thresholds, and stop logic with concrete diagnostics, limits, and rollout controls."

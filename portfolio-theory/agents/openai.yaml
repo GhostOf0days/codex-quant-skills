@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portfolio Theory"
+  short_description: "efficient-frontier stability under parameter perturbation."
+  default_prompt: "build portfolio theory workflows with concrete diagnostics, controls, and deployment safeguards."

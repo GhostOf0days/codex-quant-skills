@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forex Carry"
+  short_description: "carry yield persistence and decay by currency cohort."
+  default_prompt: "build forex carry workflows with concrete diagnostics, controls, and deployment safeguards."

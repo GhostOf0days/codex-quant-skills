@@ -1,0 +1,4 @@
+interface:
+  display_name: "News Analytics Trading"
+  short_description: "event extraction latency and sentiment-signal decay"
+  default_prompt: "build news analytics trading workflows for event extraction latency and sentiment-signal decay with concrete diagnostics, limits, and rollout controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "FPGA Engineering"
+  short_description: "timing slack distribution across top critical paths."
+  default_prompt: "build fpga engineering workflows with diagnostics, controls, and production safeguards."

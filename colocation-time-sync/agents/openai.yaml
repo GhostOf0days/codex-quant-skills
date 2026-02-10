@@ -1,0 +1,4 @@
+interface:
+  display_name: "Colocation Time Sync"
+  short_description: "clock synchronization, path symmetry, and proximity advantages"
+  default_prompt: "build colocation time sync workflows for clock synchronization, path symmetry, and proximity advantages with concrete diagnostics, limits, and rollout controls."

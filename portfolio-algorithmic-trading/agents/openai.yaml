@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portfolio Algorithmic Trading"
+  short_description: "allocation constraints, tracking-error control, and turnover discipline"
+  default_prompt: "build portfolio algorithmic trading workflows for allocation constraints, tracking-error control, and turnover discipline with concrete diagnostics, limits, and rollout controls."

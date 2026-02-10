@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compliance Surveillance"
+  short_description: "policy controls, alert triage, and audit-grade evidence trails"
+  default_prompt: "build compliance surveillance workflows for policy controls, alert triage, and audit-grade evidence trails with concrete diagnostics, limits, and rollout controls."

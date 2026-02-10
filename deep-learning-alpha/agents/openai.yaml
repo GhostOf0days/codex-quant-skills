@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deep Learning Alpha"
+  short_description: "representation learning, regularization stability, and drift monitoring"
+  default_prompt: "build deep learning alpha workflows for representation learning, regularization stability, and drift monitoring with concrete diagnostics, limits, and rollout controls."

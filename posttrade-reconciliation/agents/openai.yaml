@@ -1,0 +1,4 @@
+interface:
+  display_name: "Posttrade Reconciliation"
+  short_description: "posttrade and reconciliation workflows in production trading systems"
+  default_prompt: "build posttrade reconciliation workflows for posttrade and reconciliation workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

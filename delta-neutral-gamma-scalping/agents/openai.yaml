@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delta Neutral Gamma Scalping"
+  short_description: "dynamic hedging diagnostics for gamma capture and delta drift control"
+  default_prompt: "build delta neutral gamma scalping workflows with hedge-frequency diagnostics, pnl decomposition, and execution-risk controls."

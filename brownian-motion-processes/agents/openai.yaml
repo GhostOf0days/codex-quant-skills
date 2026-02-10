@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brownian Motion Processes"
+  short_description: "diffusion paths, variance scaling, and stopping-time behavior"
+  default_prompt: "build brownian motion processes workflows for diffusion paths, variance scaling, and stopping-time behavior with concrete diagnostics, limits, and rollout controls."

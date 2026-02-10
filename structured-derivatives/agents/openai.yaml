@@ -1,0 +1,4 @@
+interface:
+  display_name: "Structured Derivatives"
+  short_description: "structured and derivatives workflows in production trading systems"
+  default_prompt: "build structured derivatives workflows for structured and derivatives workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

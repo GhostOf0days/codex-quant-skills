@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feature Store Serving"
+  short_description: "offline-online feature parity and freshness guarantees"
+  default_prompt: "build feature store serving workflows for offline-online feature parity and freshness guarantees with concrete diagnostics, limits, and rollout controls."

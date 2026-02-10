@@ -1,0 +1,4 @@
+interface:
+  display_name: "FX Microstructure"
+  short_description: "cross-currency flow, session effects, and carry-adjusted signals"
+  default_prompt: "build fx microstructure workflows for cross-currency flow, session effects, and carry-adjusted signals with concrete diagnostics, limits, and rollout controls."

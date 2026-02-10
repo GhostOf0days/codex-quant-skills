@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEC Fundamental Anomaly Detection"
+  short_description: "issuer-filing integrity and accounting consistency controls"
+  default_prompt: "build sec fundamental anomaly detection workflows for issuer-filing integrity and accounting consistency controls with concrete diagnostics, limits, and rollout controls."

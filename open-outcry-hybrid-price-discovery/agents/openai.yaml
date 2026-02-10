@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open Outcry Hybrid Price Discovery"
+  short_description: "auction, specialist, and continuous price-formation diagnostics"
+  default_prompt: "build open outcry and hybrid price-discovery workflows with auction transition analytics, imbalance diagnostics, and mechanism-specific controls."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crossing Liquidity Access"
+  short_description: "midpoint fill quality versus lit alternatives."
+  default_prompt: "build crossing liquidity access workflows with diagnostics, controls, and production safeguards."

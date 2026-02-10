@@ -1,0 +1,4 @@
+interface:
+  display_name: "Alpha Ensemble"
+  short_description: "signal purity, crowding risk, and implementation cost drag"
+  default_prompt: "build alpha ensemble workflows for signal purity, crowding risk, and implementation cost drag with concrete diagnostics, limits, and rollout controls."

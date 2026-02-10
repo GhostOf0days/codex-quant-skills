@@ -1,0 +1,4 @@
+interface:
+  display_name: "SQL Market Data"
+  short_description: "query correctness, indexing strategy, and point-in-time consistency"
+  default_prompt: "build sql market data workflows for query correctness, indexing strategy, and point-in-time consistency with concrete diagnostics, limits, and rollout controls."

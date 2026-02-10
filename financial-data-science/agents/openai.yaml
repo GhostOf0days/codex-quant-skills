@@ -1,0 +1,4 @@
+interface:
+  display_name: "Financial Data Science"
+  short_description: "schema contracts, freshness tracking, and lineage completeness"
+  default_prompt: "build financial data science workflows for schema contracts, freshness tracking, and lineage completeness with concrete diagnostics, limits, and rollout controls."

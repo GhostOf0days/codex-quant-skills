@@ -1,0 +1,4 @@
+interface:
+  display_name: "ML Systems"
+  short_description: "ml and systems workflows in production trading systems"
+  default_prompt: "build ml systems workflows for ml and systems workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

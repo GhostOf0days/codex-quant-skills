@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Data Engineering"
+  short_description: "order-book depth behavior and spread-quality diagnostics"
+  default_prompt: "build market data engineering workflows for order-book depth behavior and spread-quality diagnostics with concrete diagnostics, limits, and rollout controls."

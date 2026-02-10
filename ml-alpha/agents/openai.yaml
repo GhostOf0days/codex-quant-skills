@@ -1,0 +1,4 @@
+interface:
+  display_name: "ML Alpha"
+  short_description: "precision, calibration, and information-coefficient stability."
+  default_prompt: "build ml alpha workflows with concrete diagnostics, controls, and deployment safeguards."

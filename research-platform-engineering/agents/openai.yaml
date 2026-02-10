@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Platform Engineering"
+  short_description: "research and platform workflows in production trading systems"
+  default_prompt: "build research platform engineering workflows for research and platform workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

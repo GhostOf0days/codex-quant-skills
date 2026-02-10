@@ -1,0 +1,4 @@
+interface:
+  display_name: "Volatility Surface Modeling"
+  short_description: "realized versus implied volatility dynamics and convexity exposure"
+  default_prompt: "build volatility surface modeling workflows for realized versus implied volatility dynamics and convexity exposure with concrete diagnostics, limits, and rollout controls."

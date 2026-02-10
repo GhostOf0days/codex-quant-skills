@@ -1,0 +1,4 @@
+interface:
+  display_name: "Regime Switching Meta Models"
+  short_description: "regime and switching workflows in production trading systems"
+  default_prompt: "build regime switching meta models workflows for regime and switching workflows in production trading systems with concrete diagnostics, limits, and rollout controls."

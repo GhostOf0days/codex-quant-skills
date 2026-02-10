@@ -1,0 +1,4 @@
+interface:
+  display_name: "Global Macro Systematic"
+  short_description: "global and macro workflows in production trading systems"
+  default_prompt: "build global macro systematic workflows for global and macro workflows in production trading systems with concrete diagnostics, limits, and rollout controls."
